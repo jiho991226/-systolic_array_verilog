@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "🧹 Cleaning Vivado simulation files..."
+rm -rf *.log *.pb *.jou *.wdb xsim.dir .Xil
+echo "✨ Clean complete!"

@@ -1,0 +1,4 @@
+#!/bin/bash
+xvlog systolic_2d.v tb_systolic_2dmodify.v
+xelab tb_systolic_2d -debug typical
+xsim tb_systolic_2d -gui

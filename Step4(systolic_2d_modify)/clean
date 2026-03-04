@@ -1,0 +1,3 @@
+#!/bin/bash
+rm -rf xsim.dir
+rm -f *.pb *.wdb *.log *.jou *.str

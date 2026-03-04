@@ -1,0 +1,4 @@
+#!/bin/bash
+xvlog mac.v tb_mac.v
+xelab tb_mac -debug typical
+xsim tb_mac -gui

@@ -1,0 +1,4 @@
+#!/bin/bash
+xvlog weight_rom.v systolic_1d.v tb_systolic_1d_rom.v
+xelab tb_systolic_1d_rom -debug typical
+xsim tb_systolic_1d_rom -gui
