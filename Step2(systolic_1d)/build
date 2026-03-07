@@ -1,4 +1,4 @@
 #!/bin/bash
-xvlog mac.v tb_mac.v
-xelab tb_mac -debug typical
-xsim tb_mac -gui
+xvlog systolic_1d.v tb_systolic_1d.v
+xelab tb_systolic_1d -debug typical
+xsim tb_systolic_1d -gui
