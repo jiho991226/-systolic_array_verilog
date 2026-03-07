@@ -1,13 +1,4 @@
 #!/bin/bash
-
-# 1. 코드 문법 검사 및 컴파일 (xvlog)
-echo "🚀 [1/3] Compiling Verilog files..."
-xvlog systolic_1d.v tb_systolic_1d.v
-
-# 2. 부품 조립 및 테스트벤치 연결 (xelab)
-echo "⚙️ [2/3] Elaborating design..."
-xelab -debug typical -top tb_systolic_1d -snapshot tb_systolic_1d_snap
-
-# 3. 시뮬레이션 파형 창 띄우기 (xsim)
-echo "📊 [3/3] Running simulation & Opening GUI..."
-xsim tb_systolic_1d_snap -gui
+xvlog mac.v tb_mac.v
+xelab tb_mac -debug typical
+xsim tb_mac -gui
